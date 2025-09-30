@@ -1,2 +1,0 @@
-# nhat-tan
-doan so
