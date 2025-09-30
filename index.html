@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Đoán Số</title>
+</head>
+<body>
+  <h2>🎮 Game Đoán Số</h2>
+  <p>Máy đã chọn một số từ 1 đến 100, bạn hãy đoán thử!</p>
+  <input type="number" id="guess" min="1" max="100">
+  <button onclick="checkGuess()">Đoán</button>
+  <p id="result"></p>
+
+  <script>
+    let randomNumber = Math.floor(Math.random() * 100) + 1;
+
+    function checkGuess() {
+      let userGuess = document.getElementById("guess").value;
+      let result = document.getElementById("result");
+
+      if (userGuess == randomNumber) {
+        result.innerHTML = "🎉 Chính xác! Bạn đã đoán đúng!";
+      } else if (userGuess > randomNumber) {
+        result.innerHTML = "⬇️ Số bạn nhập lớn hơn!";
+      } else {
+        result.innerHTML = "⬆️ Số bạn nhập nhỏ hơn!";
+      }
+    }
+  </script>
+</body>
+</html>
